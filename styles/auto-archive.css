@@ -1,0 +1,79 @@
+.auto-archive .window-content {
+	padding: 0;
+}
+.auto-archive-body {
+	display: flex;
+	flex: 1;
+	height: 100%;
+	min-height: 0;
+}
+.auto-archive-side {
+	flex: 0 0 210px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 8px;
+	border-right: 1px solid #555;
+	min-height: 0;
+}
+.auto-archive-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	overflow-y: auto;
+	flex: 1;
+}
+.auto-archive-list li {
+	padding: 4px 6px;
+	border-radius: 4px;
+	cursor: pointer;
+}
+.auto-archive-list li:hover {
+	background: rgba(255, 255, 255, 0.06);
+}
+.auto-archive-list li.active {
+	background: rgba(255, 102, 0, 0.2);
+}
+.auto-archive-list li.failed {
+	color: #ff6666;
+}
+.auto-archive-desc {
+	display: block;
+	color: #888;
+	font-size: 0.7rem;
+}
+.auto-archive-main {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	min-height: 0;
+	padding: 8px;
+}
+.auto-archive-info {
+	margin: 0 0 6px 0;
+	color: #888;
+	font-size: 0.8rem;
+}
+.auto-archive-log {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	overflow-y: auto;
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+.auto-archive-log > li {
+	flex-shrink: 0;
+}
+.auto-archive-log > li:has(.auto-archive-more) {
+	align-self: center;
+}
+.auto-archive-hit {
+	margin-top: 6px;
+	color: #cc9900;
+	font-size: 0.75rem;
+	cursor: pointer;
+}

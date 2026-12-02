@@ -1,0 +1,25 @@
+{
+  "id": "auto-archive",
+  "title": "Auto Chat Archiv",
+  "description": "Verschiebt ältere Spieltage aus dem Chat in Monatsarchive und zeigt sie in einem durchsuchbaren Betrachter",
+  "authors": [
+    {
+      "name": "Anonymus484",
+      "url": "https://github.com/Anonymus484"
+    }
+  ],
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/auto-archive.css"
+  ],
+  "url": "https://github.com/Anonymus484/auto-archive",
+  "manifest": "https://github.com/Anonymus484/auto-archive/releases/latest/download/module.json",
+  "download": "https://github.com/Anonymus484/auto-archive/releases/download/v1.0.0/module.zip"
+}
